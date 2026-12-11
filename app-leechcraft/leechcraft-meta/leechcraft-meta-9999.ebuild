@@ -46,7 +46,6 @@ RDEPEND="
 		~app-leechcraft/lc-nacheku-${PV}
 		~app-leechcraft/lc-netstoremanager-${PV}
 		~app-leechcraft/lc-networkmonitor-${PV}
-		~app-leechcraft/lc-newlife-${PV}
 		~app-leechcraft/lc-ooronee-${PV}
 		~app-leechcraft/lc-otlozhu-${PV}
 		~app-leechcraft/lc-pintab-${PV}
