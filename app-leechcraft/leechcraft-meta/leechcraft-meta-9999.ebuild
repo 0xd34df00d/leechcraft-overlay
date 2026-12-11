@@ -27,7 +27,6 @@ RDEPEND="
 		~app-leechcraft/lc-eleeminator-${PV}
 		~app-leechcraft/lc-gacts-${PV}
 		~app-leechcraft/lc-glance-${PV}
-		~app-leechcraft/lc-gmailnotifier-${PV}
 		~app-leechcraft/lc-historyholder-${PV}
 		~app-leechcraft/lc-hotsensors-${PV}
 		~app-leechcraft/lc-hotstreams-${PV}
