@@ -9,7 +9,7 @@ DESCRIPTION="Poshuku, the full-featured web browser plugin for LeechCraft"
 
 SLOT="0"
 KEYWORDS=""
-IUSE="+autosearch debug +dcac +cleanweb +fatape +filescheme +fua +idn +keywords +onlinebookmarks
+IUSE="+autosearch debug +cleanweb +fatape +filescheme +fua +idn +keywords +onlinebookmarks
 postgres qrd +speeddial +sqlite +webengine"
 
 DEPEND="~app-leechcraft/lc-core-${PV}[postgres?]
@@ -31,7 +31,6 @@ src_configure() {
 		-DENABLE_IDN=$(usex idn)
 		-DENABLE_POSHUKU_AUTOSEARCH=$(usex autosearch)
 		-DENABLE_POSHUKU_CLEANWEB=$(usex cleanweb)
-		-DENABLE_POSHUKU_DCAC=$(usex dcac)
 		-DENABLE_POSHUKU_FATAPE=$(usex fatape)
 		-DENABLE_POSHUKU_FILESCHEME=$(usex filescheme)
 		-DENABLE_POSHUKU_FUA=$(usex fua)
