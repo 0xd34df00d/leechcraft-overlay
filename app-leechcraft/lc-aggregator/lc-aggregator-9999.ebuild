@@ -9,15 +9,13 @@ DESCRIPTION="Full-featured RSS/Atom feed reader for LeechCraft"
 
 SLOT="0"
 KEYWORDS=""
-IUSE="debug postgres +sqlite"
+IUSE="debug"
 
 DEPEND="
-	~app-leechcraft/lc-core-${PV}[postgres?]
+	~app-leechcraft/lc-core-${PV}
 	dev-qt/qtbase:6[cups,network,sql,widgets,xml]
 "
 RDEPEND="${DEPEND}
-	dev-qt/qtbase:6[postgres?,sqlite?]
+	dev-qt/qtbase:6[sqlite]
 	virtual/leechcraft-downloader-http
 "
-
-REQUIRED_USE="|| ( sqlite postgres )"
