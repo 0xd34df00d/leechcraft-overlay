@@ -13,7 +13,7 @@ IUSE="+autosearch debug +cleanweb +fatape +filescheme +fua +keywords +onlinebook
 qrd +speeddial +webengine"
 
 DEPEND="~app-leechcraft/lc-core-${PV}
-	dev-qt/qtbase:6[cups,network,sql,widgets,xml]
+	dev-qt/qtbase:6[network,sql,widgets,xml]
 	cleanweb? ( dev-qt/qtbase:6[concurrent] )
 	qrd? ( media-gfx/qrencode:= )
 	webengine? ( dev-qt/qtwebengine:6 )
