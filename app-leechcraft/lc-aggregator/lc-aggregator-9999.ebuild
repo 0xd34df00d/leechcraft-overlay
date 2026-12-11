@@ -13,7 +13,7 @@ IUSE="debug"
 
 DEPEND="
 	~app-leechcraft/lc-core-${PV}
-	dev-qt/qtbase:6[cups,network,sql,widgets,xml]
+	dev-qt/qtbase:6[network,sql,widgets,xml]
 "
 RDEPEND="${DEPEND}
 	dev-qt/qtbase:6[sqlite]
