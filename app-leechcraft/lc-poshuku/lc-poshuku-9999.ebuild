@@ -16,7 +16,7 @@ DEPEND="~app-leechcraft/lc-core-${PV}
 	dev-qt/qtbase:6[network,sql,widgets,xml]
 	cleanweb? ( dev-qt/qtbase:6[concurrent] )
 	qrd? ( media-gfx/qrencode:= )
-	webengine? ( dev-qt/qtwebengine:6 )
+	webengine? ( dev-qt/qtwebengine:6[widgets] )
 "
 RDEPEND="${DEPEND}
 	dev-qt/qtbase:6[sqlite]
