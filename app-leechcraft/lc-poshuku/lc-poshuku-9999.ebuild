@@ -10,20 +10,18 @@ DESCRIPTION="Poshuku, the full-featured web browser plugin for LeechCraft"
 SLOT="0"
 KEYWORDS=""
 IUSE="+autosearch debug +cleanweb +fatape +filescheme +fua +keywords +onlinebookmarks
-postgres qrd +speeddial +sqlite +webengine"
+qrd +speeddial +webengine"
 
-DEPEND="~app-leechcraft/lc-core-${PV}[postgres?]
+DEPEND="~app-leechcraft/lc-core-${PV}
 	dev-qt/qtbase:6[cups,network,sql,widgets,xml]
 	cleanweb? ( dev-qt/qtbase:6[concurrent] )
 	qrd? ( media-gfx/qrencode:= )
 	webengine? ( dev-qt/qtwebengine:6 )
 "
 RDEPEND="${DEPEND}
-	dev-qt/qtbase:6[postgres?,sqlite?]
+	dev-qt/qtbase:6[sqlite]
 	virtual/leechcraft-downloader-http
 "
-
-REQUIRED_USE="|| ( postgres sqlite )"
 
 src_configure() {
 	local mycmakeargs=(
