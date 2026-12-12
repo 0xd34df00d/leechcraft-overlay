@@ -11,7 +11,7 @@ DESCRIPTION="Core of LeechCraft, the modular network client"
 
 SLOT="0"
 KEYWORDS=""
-IUSE="debug doc postgres +qwt"
+IUSE="debug doc +qwt"
 
 DEPEND="
 	dev-libs/boost:=
@@ -20,7 +20,7 @@ DEPEND="
 	qwt? ( x11-libs/qwt:6[qt6] )
 "
 RDEPEND="${DEPEND}
-	dev-qt/qtbase:6[postgres?,sqlite]
+	dev-qt/qtbase:6[sqlite]
 	dev-qt/qtsvg:6
 	|| (
 		kde-frameworks/oxygen-icons
