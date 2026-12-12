@@ -17,7 +17,7 @@ DEPEND="
 	dev-libs/boost:=
 	dev-qt/qtbase:6[concurrent,dbus,gui,network,ssl,sql,widgets,xml]
 	dev-qt/qtdeclarative:6[widgets]
-	qwt? ( x11-libs/qwt:6[qt6] )
+	qwt? ( x11-libs/qwt:6= )
 "
 RDEPEND="${DEPEND}
 	dev-qt/qtbase:6[sqlite]
