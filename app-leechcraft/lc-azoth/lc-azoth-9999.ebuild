@@ -21,7 +21,10 @@ COMMON_DEPEND="
 	dev-qt/qtbase:6[concurrent,network,sql,xml]
 	dev-qt/qtwebengine:6[widgets]
 	autoidler? ( x11-libs/libXScrnSaver )
-	otroid? ( net-libs/libotr )
+	otroid? (
+		dev-libs/libgcrypt:=
+		net-libs/libotr
+	)
 	sarin? ( net-libs/tox:= )
 	xmpp? ( >=net-libs/qxmpp-1.16.0:= )
 	xtazy? ( ~app-leechcraft/lc-xtazy-${PV} )
