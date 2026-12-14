@@ -15,8 +15,10 @@ IUSE="debug doc +qwt"
 
 DEPEND="
 	dev-libs/boost:=
-	dev-qt/qtbase:6[concurrent,dbus,gui,network,ssl,sql,widgets,xml]
+	dev-qt/qtbase:6[X,concurrent,dbus,gui,network,ssl,sql,widgets,xml]
 	dev-qt/qtdeclarative:6[widgets]
+	x11-libs/libX11
+	x11-libs/libxcb:=
 	qwt? ( x11-libs/qwt:6= )
 "
 RDEPEND="${DEPEND}
