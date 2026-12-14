@@ -13,7 +13,7 @@ IUSE="debug geoip"
 
 DEPEND="
 	~app-leechcraft/lc-core-${PV}
-	net-libs/libtorrent-rasterbar:=
+	>=net-libs/libtorrent-rasterbar-2.0:=
 	geoip? ( dev-libs/libmaxminddb:= )
 "
 RDEPEND="${DEPEND}"
