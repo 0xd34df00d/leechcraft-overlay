@@ -10,7 +10,7 @@ DESCRIPTION="Azoth, the modular IM client for LeechCraft"
 SLOT="0"
 KEYWORDS=""
 IUSE="debug doc +abbrev +acetamide +autoidler +autopaste +birthdaynotifier
-	+chathistory +crypt +depester +embedmedia +herbicide +hili +isterique
+	+chathistory +depester +embedmedia +herbicide +hili +isterique
 	+keeso +lastseen +latex +metacontacts +murm +nativeemoticons +otroid sarin
 	shx +spell +standardstyles +tracolor velvetbird +woodpecker +xmpp +xtazy"
 
@@ -21,7 +21,6 @@ COMMON_DEPEND="
 	dev-qt/qtbase:6[concurrent,network,sql,xml]
 	dev-qt/qtwebengine:6[widgets]
 	autoidler? ( x11-libs/libXScrnSaver )
-	crypt? ( app-crypt/qca:2 )
 	otroid? ( net-libs/libotr )
 	sarin? ( net-libs/tox:= )
 	xmpp? ( >=net-libs/qxmpp-1.12.0 )
@@ -32,7 +31,6 @@ DEPEND="${COMMON_DEPEND}
 "
 RDEPEND="${COMMON_DEPEND}
 	dev-qt/qtbase:6[sqlite]
-	crypt? ( app-crypt/qca:2[gpg] )
 	latex? (
 		virtual/imagemagick-tools
 		virtual/latex-base
@@ -42,7 +40,6 @@ RDEPEND="${COMMON_DEPEND}
 
 src_configure() {
 	local mycmakeargs=(
-		-DENABLE_CRYPT=$(usex crypt)
 		-DWITH_DOCS=$(usex doc)
 		-DENABLE_AZOTH_ABBREV=$(usex abbrev)
 		-DENABLE_AZOTH_ACETAMIDE=$(usex acetamide)
