@@ -23,16 +23,12 @@
 		<flag name="isterique">Build Isterique plugin for neutralizing excessive caps lock usage</flag>
 		<flag name="keeso">Build plugin for changing text into SoMEtHInG lIKe THiS</flag>
 		<flag name="lastseen">Build plugin for client-side recording of the last online/available time</flag>
-		<flag name="metacontacts">Build plugin for metacontacts support</flag>
-		<flag name="murm">Build Murm, the VKontakte messaging support via their native API (instead of XMPP)</flag>
 		<flag name="nativeemoticons">Build support for native Azoth's emoticons packs</flag>
 		<flag name="otroid">Build OTRoid, plugin for the Off-the-Record deniable encryption system</flag>
 		<flag name="sarin">Build Sarin, Tox protocol support module. Please add mva overlay to use <pkg>net-libs/tox</pkg></flag>
 		<flag name="shx">Build shell command executor plugin</flag>
 		<flag name="standardstyles">Build support for standard Azoth styles engine</flag>
 		<flag name="tracolor">Build color-indicating contacts activity tracker</flag>
-		<flag name="velvetbird">Build support for protocols provided by libpurple</flag>
-		<flag name="woodpecker">Build Woodpecker, the Twitter client plugin</flag>
 		<flag name="xtazy">Build Xtazy for publishing currently playing tune</flag>
 	</use>
 </pkgmetadata>

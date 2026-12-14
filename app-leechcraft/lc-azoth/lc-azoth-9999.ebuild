@@ -11,8 +11,8 @@ SLOT="0"
 KEYWORDS=""
 IUSE="debug doc +abbrev +acetamide +autoidler +autopaste +birthdaynotifier
 	+chathistory +depester +embedmedia +herbicide +hili +isterique
-	+keeso +lastseen +latex +metacontacts +murm +nativeemoticons +otroid sarin
-	shx +spell +standardstyles +tracolor velvetbird +woodpecker +xmpp +xtazy"
+	+keeso +lastseen +latex +nativeemoticons +otroid sarin
+	shx +spell +standardstyles +tracolor +xmpp +xtazy"
 
 REQUIRED_USE="|| ( standardstyles )"
 
@@ -54,10 +54,8 @@ src_configure() {
 		-DENABLE_AZOTH_ISTERIQUE=$(usex isterique)
 		-DENABLE_AZOTH_KEESO=$(usex keeso)
 		-DENABLE_AZOTH_LASTSEEN=$(usex lastseen)
-		-DENABLE_AZOTH_METACONTACTS=$(usex metacontacts)
 		-DENABLE_AZOTH_MODNOK=$(usex latex)
 		-DENABLE_MEDIACALLS=OFF
-		-DENABLE_AZOTH_MURM=$(usex murm)
 		-DENABLE_AZOTH_NATIVEEMOTICONS=$(usex nativeemoticons)
 		-DENABLE_AZOTH_OTROID=$(usex otroid)
 		-DENABLE_AZOTH_ROSENTHAL=$(usex spell)
@@ -65,7 +63,6 @@ src_configure() {
 		-DENABLE_AZOTH_SHX=$(usex shx)
 		-DENABLE_AZOTH_STANDARDSTYLES=$(usex standardstyles)
 		-DENABLE_AZOTH_TRACOLOR=$(usex tracolor)
-		-DENABLE_AZOTH_VELVETBIRD=$(usex velvetbird)
 		-DENABLE_AZOTH_XOOX=$(usex xmpp)
 		-DENABLE_AZOTH_XTAZY=$(usex xtazy)
 	)
