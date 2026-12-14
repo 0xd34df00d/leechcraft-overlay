@@ -23,7 +23,7 @@ COMMON_DEPEND="
 	autoidler? ( x11-libs/libXScrnSaver )
 	otroid? ( net-libs/libotr )
 	sarin? ( net-libs/tox:= )
-	xmpp? ( >=net-libs/qxmpp-1.16.0 )
+	xmpp? ( >=net-libs/qxmpp-1.16.0:= )
 	xtazy? ( ~app-leechcraft/lc-xtazy-${PV} )
 "
 DEPEND="${COMMON_DEPEND}
