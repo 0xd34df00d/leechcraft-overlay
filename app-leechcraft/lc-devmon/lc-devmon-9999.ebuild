@@ -13,5 +13,5 @@ IUSE="debug"
 
 DEPEND="
 	~app-leechcraft/lc-core-${PV}
-	virtual/udev"
+	virtual/libudev:="
 RDEPEND="${DEPEND}"
