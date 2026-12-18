@@ -12,7 +12,7 @@ KEYWORDS=""
 IUSE="debug"
 
 DEPEND="
-	~app-leechcraft/lc-core-${PV}
+	~app-leechcraft/lc-core-${PV}[qwt]
 	dev-qt/qtdeclarative:6
 "
 RDEPEND="${DEPEND}
