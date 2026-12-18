@@ -13,7 +13,7 @@ IUSE="debug +metida +hestia"
 
 DEPEND="
 	~app-leechcraft/lc-core-${PV}
-	dev-qt/qtbase:6[cups,sql,xml]
+	dev-qt/qtbase:6[sql,widgets,xml]
 	dev-qt/qtdeclarative:6[widgets]
 	metida? ( dev-qt/qtbase:6[network] )
 "
